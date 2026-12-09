@@ -12,10 +12,11 @@ Sample Application Template:
 
 ## About me
 1. Name (and nicknames like your github and irc usernames)
-2. University / program / year / expected graduation date
+2. University / program / year / expected graduation date (if applicable)
 3. Contact info (email, phone, etc.)
 4. Time zone
 5. Link to a resume (if you want)
+6. AI disclosure: Are you using AI and how? (e.g. did you use it for writing this proposal, do you use it for code contributions, emails, etc?)
 
 ## Code contribution
 * Link to a pull request or code sample goes here.

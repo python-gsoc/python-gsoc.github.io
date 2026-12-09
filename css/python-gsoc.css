@@ -15,6 +15,10 @@ label {
     padding-right: 2em;
 }
 
+.warning strong {
+	color: #000000;
+}
+
 /* Alternate coloured ribbon */
 .ribbon {
     background: #16536e;
@@ -118,3 +122,5 @@ div.problem {
 .responsive-img {
   width: 100%;
 }
+
+
