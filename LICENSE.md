@@ -5,7 +5,7 @@ __Creative Commons Attribution 4.0 International License__.
 
 This refers specifically to all content stored at
 <https://github.com/python-gsoc/python-gsoc.github.io> to be displayed at
-<http://python-gsoc.org/>.
+<https://python-gsoc.org/>.
 
 Please note that this does not include the GSoC contributor blogs (available at
 <https://blogs.python-gsoc.org/>) which are the property of the individual
